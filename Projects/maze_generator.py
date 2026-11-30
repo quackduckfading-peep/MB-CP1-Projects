@@ -19,7 +19,22 @@ def row(walls, space):
 
 t.showturtle()
 
+screen.tracer(0)
 row(1, 0)
 t.exitonclick()
 
-"""rows = [[1, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 0, 1], [1, 0, 1, 0, 0, 0, 0, 1, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 0, 1], ]"""
+#Note to Self: It's just an invisible square with only one side being shown.
+
+# Row 1 - "0, 0, 1, 0, 0, 1"
+# Row 2 - "1, 0, 1, 0, 0, 1"
+# Row 3 - "1, 0, 1, 0, 0, 1"
+# Row 4 - "1, 0, 1, 0, 1, 1"
+# Row 5 - "1, 0, 1, 0, 1, 1"
+# Row 6 - "1, 0, 0, 1, 0, 1"
+
+# Column 1 - "1, 0, 1, 1, 1, 1, 1, 1"
+# Column 2 - "1, 0, 0, 0, 0, 0, 0, 1"
+# Column 3 - "1, 1, 1, 1, 1, 1, 0, 1"
+# Column 4 - "1, 0, 0, 0, 0, 0, 1, 1"
+# Column 5 - "1, 0, 0, 0, 1, 1, 0, 1"
+# Column 6 - "1, 1, 1, 1, 1, 1, 0, 1"
