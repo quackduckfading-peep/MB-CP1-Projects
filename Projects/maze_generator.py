@@ -3,29 +3,24 @@
 import turtle as t
 import random as r
 
-ruff = r.randint(1,11)
-def istsy():
-    pack = []
-    for r in ruff:
-        print(pack)
-"""def row(walls, space):
-    space = 0
-    space = 0
-    walls = 1
-    while walls == 1:
-        t.penup()
-        t.left(45)
-        t.forward(25)
-        t.right(45)
-        t.pendown()
-        t.right(90)
-        t.forward(25)
-    while space == 0:
-        t.penup()
-        t.forward(25)
-"""
+pif = r.randint(2,10)
+
+
+mazze_1 = [pif, pif, 1, pif, 1, pif, pif, 1]
+mazze_2 = [1, pif, 1, pif, pif, 1, pif, 1]
+mazze_3 = [1, pif, 1, pif, pif, pif, pif, 1]
+mazze_4 = [1, pif, 1, pif, 1, pif, pif, 1]
+mazze_5 = [1, pif, pif, pif, pif, pif, pif, 1]
+print(*mazze_1)
+print(*mazze_2)
+print(*mazze_3)
+print(*mazze_4)
+print(*mazze_5)
+
+
+
 t.showturtle()
-row(1, 0)
+"""row(1, 0)"""
 t.exitonclick()
 
 #Note to Self: It's just an invisible square with only one side being shown.
