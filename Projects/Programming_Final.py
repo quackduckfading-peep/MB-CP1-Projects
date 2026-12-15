@@ -16,6 +16,21 @@ def magic_room():
         inventory.add(*triangle_spellbook)
         print(f"The circle shaped spellbook has been added to your inventory.")
         inventory.add(*circle_spellbook)
+    qip = input(f"Would you like to train?").strip().lower()
+    if qip == "yes":
+        magic +2
+        print(f"You trained and gained +{magic} magic skills.")
+    else:
+        print(f"Okay.")
+
+def combat_train_room():
+    print(f"Combat Training")
+    tnt = input("Would you like to train?").strip().lower()
+    if tnt == "yes":
+        combat_skills +5
+        print(f"You trained and gained +{combat_skills} combat skills.")
+    else:
+        print(f"Okay.")
 
 def intro():
     print(f"You are in the future. This place is called the Mirror Room.")
@@ -41,6 +56,7 @@ def intro():
     print(f"This seventh mirror will remain locked until you have defeated History. History is a miniboss battle in room four. You can call this room 'Shop'")
     print(f"This fourth mirror is where History resides. You may fight it once you are ready.")
     print(f"This thir mirror is called Skeleton Room. You may practice how well you can fight here without gaining anything in turn. It is simply to test your own limits.")
+    break
 
 def mirror():
     choose = input(f"Which of the mirrors would you like to enter?").strip().lower()
@@ -58,3 +74,7 @@ def mirror():
 
 
 inventory = []
+intro()
+exit = False
+while mirror = True:
+    mirror()
